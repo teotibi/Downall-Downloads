@@ -50,11 +50,35 @@ Il programma non è ancora firmato con un certificato a pagamento. L'installer c
 
 ### macOS
 
-Downall 0.1 per Mac (Apple Silicon).
+Downall 0.1 per Mac (Apple Silicon)
+Software di proprietà di Matteo Tibiletti
+
+Installazione
+1. Apri Downall-0.1-mac.dmg
+2. Trascina Downall nella cartella Applicazioni
+3. Al primo avvio fai clic destro su Downall > Apri > Apri
+   (l'app non è ancora firmata con un certificato Apple a pagamento)
+
+La versione si legge in File > Info su Downall.
+
 
 ### Windows
 
-Downall 0.1 per Windows (64 bit). Include download di video MP4/MKV, immagini, documenti e archivi; supporta pausa e ripresa. Il browser integrato è disponibile nella versione per Mac.
+Downall 0.1 per Windows (64 bit)
+Software di proprietà di Matteo Tibiletti
+
+Installazione
+1. Fai doppio clic su Downall-Setup-0.1-windows.exe
+2. Se Windows mostra "Windows ha protetto il PC", scegli "Ulteriori informazioni" > "Esegui comunque"
+   (il programma non è ancora firmato con un certificato a pagamento)
+3. Segui la procedura guidata; troverai Downall sul desktop e nel menu Start.
+
+La versione si legge in File > Info su Downall.
+
+Questa è la versione semplificata per Windows: incolli l'indirizzo, vedi l'elenco dei file divisi per tipo e scarichi
+(video MP4/MKV, immagini, documenti, archivi; YouTube, Vimeo e altre piattaforme; pausa e ripresa).
+Il browser integrato con il pop-up killer è solo nella versione per Mac.
+
 <!-- CHANGELOG_END -->
 
 ## Limitazioni
