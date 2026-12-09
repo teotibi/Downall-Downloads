@@ -7,7 +7,7 @@ Downall analizza una pagina web o un link diretto e presenta i file disponibili 
 > Software di proprietà di Matteo Tibiletti.
 
 <!-- APP_VERSION_BLOCK_START -->
-## Ultima versione: v0.1
+## Ultima versione: v0.2
 
 Scarica l'ultima versione per il tuo sistema operativo:
 
@@ -46,15 +46,15 @@ L'app non è ancora firmata con un certificato Apple a pagamento.
 Il programma non è ancora firmato con un certificato a pagamento. L'installer crea i collegamenti sul desktop e nel menu Start.
 
 <!-- CHANGELOG_START -->
-## Cosa c'è di nuovo in v0.1
+## Cosa c'è di nuovo in v0.2
 
 ### macOS
 
-Downall 0.1 per Mac (Apple Silicon)
+Downall 0.2 per Mac (Apple Silicon)
 Software di proprietà di Matteo Tibiletti
 
 Installazione
-1. Apri Downall-0.1-mac.dmg
+1. Apri Downall-0.2-mac.dmg
 2. Trascina Downall nella cartella Applicazioni
 3. Al primo avvio fai clic destro su Downall > Apri > Apri
    (l'app non è ancora firmata con un certificato Apple a pagamento)
@@ -64,20 +64,20 @@ La versione si legge in File > Info su Downall.
 
 ### Windows
 
-Downall 0.1 per Windows (64 bit)
+Downall 0.2 per Windows (64 bit)
 Software di proprietà di Matteo Tibiletti
 
 Installazione
-1. Fai doppio clic su Downall-Setup-0.1-windows.exe
+1. Fai doppio clic su Downall-Setup-0.2-windows.exe
 2. Se Windows mostra "Windows ha protetto il PC", scegli "Ulteriori informazioni" > "Esegui comunque"
    (il programma non è ancora firmato con un certificato a pagamento)
 3. Segui la procedura guidata; troverai Downall sul desktop e nel menu Start.
 
 La versione si legge in File > Info su Downall.
 
-Questa è la versione semplificata per Windows: incolli l'indirizzo, vedi l'elenco dei file divisi per tipo e scarichi
-(video MP4/MKV, immagini, documenti, archivi; YouTube, Vimeo e altre piattaforme; pausa e ripresa).
-Il browser integrato con il pop-up killer è solo nella versione per Mac.
+Come funziona: incolli l'indirizzo, vedi l'elenco dei file divisi per tipo, gli episodi di una serie con il loro titolo
+e scarichi (video MP4/MKV, immagini, documenti, archivi; YouTube, Vimeo e altre piattaforme; pausa e ripresa).
+Il pannello "Browser" naviga come un browser normale, con pop-up killer, e mostra a destra i file trovati.
 
 <!-- CHANGELOG_END -->
 
